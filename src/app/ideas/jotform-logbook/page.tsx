@@ -76,9 +76,7 @@ export const metadata: Metadata = {
     'Company Transparency',
 
     // Core Identity
-    'Product Designer',
-    'UX Designer',
-    'UI/UX Designer',
+    'Design Engineer',
     'Internal Tool Design',
 
     // Specialization

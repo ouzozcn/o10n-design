@@ -34,7 +34,7 @@ const InfoCard: React.FC<InfoCardProps> = () => {
         </div>
         <div className="Animated__Text flex flex-col lg:flex-row gap-2 lg:justify-center lg:items-center justify-start items-start">
           <div className="font-sans text-black text-xl md:text-2xl flex flex-col gap-4">
-            <p>Product designer who</p>
+            <p>Design Engineer who</p>
           </div>
           <TextType
             text={[

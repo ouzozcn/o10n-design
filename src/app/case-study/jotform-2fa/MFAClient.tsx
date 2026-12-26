@@ -102,7 +102,7 @@ export default function MFAClient() {
             Designing a secure and frictionless 2FA experience for over 30M Jotform users
           </div>
           <div className="MetaInfoRow flex flex-col md:flex-row w-full px-24 py-4 gap-4 lg:gap-24 justify-center items-center md:items-start text-center md:text-start">
-            <MetaInfo title="My Roles" firstMeta="Product Designer" secondMeta="UX Researcher" />
+            <MetaInfo title="My Role" firstMeta="Design Engineer" secondMeta="UX Research" />
             <MetaInfo
               title="Team"
               firstMeta="1 Back-end Dev"
@@ -123,7 +123,7 @@ export default function MFAClient() {
 
       <div className="BodyContainer flex flex-col gap-0 font-sans">
         <div className="p-4 md:px-16 md:py-8 text-xl text-center font-medium text-stone-900">
-          As a product designer in Jotform&apos;s Enterprise Division, I led the design and rollout
+          In Jotform&apos;s Enterprise Division, I led the design and rollout
           of a platform-wide Two-Factor Authentication (2FA) feature—addressing 2,000+ user requests
           and fulfilling enterprise-grade security needs without compromising usability.
         </div>

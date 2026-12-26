@@ -138,11 +138,7 @@ export const metadata: Metadata = {
     'Usability Testing',
 
     // Core Identity
-    'Product Designer',
-    'User Researcher',
-    'UX Designer',
-    'UI Designer',
-    'UI/UX Designer',
+    'Design Engineer',
 
     // Personal Brand
     'Oğuzhan Özcan',

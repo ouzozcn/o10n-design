@@ -92,7 +92,7 @@ export const metadata: Metadata = {
 
     // Creator
     'Oğuzhan Özcan Case Studies',
-    'Jotform Product Designer',
+    'Jotform Design Engineer',
   ].join(', '),
   metadataBase: new URL('https://o10n.design'),
   applicationName: 'o10n.design',

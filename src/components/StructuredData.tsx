@@ -6,9 +6,9 @@ export default function StructuredData() {
       '@id': 'https://o10n.design/#person',
       name: 'Oğuzhan Özcan',
       alternateName: ['Oğuzhan Özcan', 'Oğuz Özcan'],
-      jobTitle: 'Product Designer & Design Engineer',
+      jobTitle: 'Design Engineer',
       description:
-        'Research-based product designer and design engineer specializing in SaaS B2B, design systems, and AI-driven workflows. Experienced in bridging design–development gaps with developer-friendly components, scalable systems, and accessibility-first solutions.',
+        'Design Engineer building accessible enterprise software and design systems with React and TypeScript.',
       worksFor: {
         '@type': 'Organization',
         name: 'Jotform',
@@ -18,7 +18,7 @@ export default function StructuredData() {
       mainEntityOfPage: 'https://o10n.design',
       image: {
         '@type': 'ImageObject',
-        url: 'https://o10n.design/public/img/og_images/o10n_open_graph.png',
+        url: 'https://o10n.design/img/og_images/o10n_open_graph.png',
         width: 1200,
         height: 630,
       },
@@ -89,7 +89,7 @@ export default function StructuredData() {
       },
       hasOccupation: {
         '@type': 'Occupation',
-        name: 'Product Designer & Design Engineer',
+        name: 'Design Engineer',
         description:
           'Designs user-centered, scalable digital products and leads design-to-code workflows.',
       },
@@ -145,7 +145,7 @@ export default function StructuredData() {
           name: 'Who is Oğuzhan Özcan?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Oğuzhan Özcan is a product designer and design engineer who likes to solve complex problems with data analysis, research, and testing.',
+            text: 'Oğuzhan Özcan is a Design Engineer who likes to solve complex problems with data analysis, research, and testing.',
           },
         },
         {

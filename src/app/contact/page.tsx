@@ -8,12 +8,12 @@ import MailIcon from '@mui/icons-material/Mail';
 export const metadata: Metadata = {
   title: "Contact | Oğuzhan Özcan | Let's Work Together",
   description:
-    'Get in touch with Oğuzhan Özcan, Product Designer & Design Engineer at Jotform Enterprise. Available for collaborations, freelance projects, speaking opportunities, and design consultations. Connect via LinkedIn, email, or explore my work on GitHub, Behance, and Dribbble.',
+    'Get in touch with Oğuzhan Özcan, Design Engineer. Available for collaborations, freelance projects, speaking opportunities, and design consultations. Connect via LinkedIn, email, or explore my work on GitHub, Behance, and Dribbble.',
   alternates: {
     canonical: 'https://o10n.design/contact',
   },
   openGraph: {
-    title: 'Contact Oğuzhan Özcan | Product Designer & Design Engineer',
+    title: 'Contact Oğuzhan Özcan | Design Engineer',
     description:
       'Connect with me for collaborations, freelance work, or design consultations. 5+ years in SaaS product design, design systems, and accessibility. Based in Ankara, Turkey.',
     url: 'https://o10n.design/contact',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: 'https://o10n.design/img/og_images/contact_open_graph.png',
         width: 1200,
         height: 630,
-        alt: 'Contact Oğuzhan Özcan - Product Designer & Design Engineer - o10n',
+        alt: 'Contact Oğuzhan Özcan - Design Engineer - o10n',
       },
     ],
     siteName: 'o10n.design',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: "Contact Oğuzhan Özcan | Let's Work Together",
     description:
-      'Product designer & design engineer. Available for collaborations, freelance projects, and consultations. Connect via LinkedIn or email.',
+      'Design Engineer. Available for collaborations, freelance projects, and consultations. Connect via LinkedIn or email.',
     images: ['https://o10n.design/img/og_images/contact_open_graph.png'],
     creator: '@ouzozcn',
     site: '@ouzozcn',
@@ -52,8 +52,8 @@ export const metadata: Metadata = {
   keywords: [
     // Contact Intent
     'Contact Oğuzhan Özcan',
-    'Hire Product Designer',
-    'Freelance Product Designer',
+    'Hire Design Engineer',
+    'Freelance Design Engineer',
     'Design Consultation',
     'UX Design Services',
 
@@ -67,9 +67,9 @@ export const metadata: Metadata = {
     // Collaboration Types
     'Design Collaboration',
     'Freelance Design Work',
-    'Remote Product Designer',
+    'Remote Design Engineer',
     'Design Engineer for Hire',
-    'Contract Product Designer',
+    'Contract Design Engineer',
 
     // Platforms
     'LinkedIn Oğuzhan Özcan',
@@ -78,9 +78,9 @@ export const metadata: Metadata = {
     'Dribbble ouzozcn',
 
     // Location
-    'Product Designer Turkey',
-    'Designer in Ankara',
-    'Remote Designer Turkey',
+    'Design Engineer Turkey',
+    'Design Engineer in Ankara',
+    'Remote Design Engineer Turkey',
 
     // Personal Brand
     'Oğuzhan Özcan',
@@ -150,7 +150,7 @@ export default function Contact() {
           freelance projects, speaking opportunities, or just sharing ideas.
         </h2>
         <h2 className="text-xl text-center font-sans text-stone-900 flex items-center justify-center">
-          Product Designer & Design Engineer · Based in Ankara, Turkey
+          Design Engineer · Based in Ankara, Turkey
         </h2>
       </div>
       <div className="PageContent flex flex-col w-full border-b border-stone-900 bg-orange-50">

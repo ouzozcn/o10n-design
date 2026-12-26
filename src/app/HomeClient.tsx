@@ -34,7 +34,7 @@ export default function HomeClient() {
   return (
     <div className="w-[calc(100%-1rem)] md:w-[calc(100%-4rem)] mx-2 md:mx-8 border-collapse border border-stone-900 min-h-screen bg-theme-primary">
       <div className="flex flex-col w-full p-1 text-theme-primary text-center text-sm md:text-base lg:text-lg border-b border-stone-900 min-h-8 lg:min-h-10 items-center justify-center">
-        <h1>Oğuzhan Özcan - Product Designer & Design Engineer</h1>
+        <h1>Oğuzhan Özcan - Design Engineer</h1>
       </div>
 
       <div className="flex flex-col lg:flex-row w-full">
@@ -271,10 +271,10 @@ export default function HomeClient() {
           {/* GitHub Activity Map Section Starts */}
           <div className="activity__map relative flex flex-col gap-8 w-full h-auto lg:min-h-[600px] p-12 md:p-16 justify-center items-center border-b bg-stone-800  border-stone-900  ">
             <div className="text-lime-200 text-xl text-center font-sans font-normal lg:text-3xl">
-              My Design Engineer Journey
+              My Work as a Design Engineer
             </div>
             <div className="text-lime-50 text-sm text-center font-normal font-sans lg:text-base lg:px-24">
-              I'm transitioning from product designer to design engineer{' '}
+              I explore how interfaces work{' '}
               <RoughAnnotate
                 type="box"
                 padding={2}
@@ -284,8 +284,8 @@ export default function HomeClient() {
               >
                 one commit at a time.
               </RoughAnnotate>{' '}
-              This GitHub activity map reflects my daily practice: learning Front-End, building
-              components, and mastering the tools that bridge design and code.
+              This GitHub activity map shows my work building components, testing interactions,
+              and trying out new ideas in code.
             </div>
 
             <div className="w-full overflow-x-auto">

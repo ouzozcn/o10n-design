@@ -65,7 +65,7 @@ export default function JotformLogbookClient() {
             An internal tool for better company awareness
           </div>
           <div className="MetaInfoRow flex flex-col md:flex-row w-full px-24 py-4 gap-4 lg:gap-24 justify-center items-center md:items-start">
-            <MetaInfo title="My Role" firstMeta="Product Designer" />
+            <MetaInfo title="My Role" firstMeta="Design Engineer" />
             <MetaInfo title="Timeline" firstMeta="October 2024" />
             <MetaInfo title="Toolstack" firstMeta="Figma" />
           </div>

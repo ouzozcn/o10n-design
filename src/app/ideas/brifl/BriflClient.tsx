@@ -100,7 +100,7 @@ export default function BriflClient() {
             create, share, and analyze forms seamlessly.
           </div>
           <div className="MetaInfoRow flex flex-col md:flex-row w-full px-24 py-4 gap-4 lg:gap-24 justify-center items-center md:items-start">
-            <MetaInfo title="My Roles" firstMeta="Product Designer" secondMeta="User Researcher" />
+            <MetaInfo title="My Role" firstMeta="Design Engineer" secondMeta="User Research" />
             <MetaInfo title="Methodologies" firstMeta="Double Diamond" />
             <MetaInfo title="Timeline" firstMeta="January - December 2022" />
             <MetaInfo title="Toolstack" firstMeta="Figma" thirdMeta="maze" />

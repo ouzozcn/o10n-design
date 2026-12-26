@@ -5,23 +5,23 @@ import { Footer } from '@/components/Footer';
 import Button from '@/components/Button';
 import ArrowOutwardRoundedIcon from '@mui/icons-material/ArrowOutwardRounded';
 export const metadata: Metadata = {
-  title: 'About Me | Senior Product Designer & Design Engineer | Oğuzhan Özcan',
+  title: 'About Me | Design Engineer | Oğuzhan Özcan',
   description:
-    'Senior Product Designer transitioning to design engineering. 7+ years designing enterprise SaaS products at Jotform and Enocta. Building accessible, data-driven products with React, TypeScript, and design systems. From research to production code.',
+    'Meet Oğuzhan Özcan, a Design Engineer who researches, designs, builds, and evaluates enterprise software with React and TypeScript.',
   alternates: {
     canonical: 'https://o10n.design/about-me',
   },
   openGraph: {
-    title: 'About Oğuzhan Özcan | Senior Product Designer & Design Engineer',
+    title: 'About Oğuzhan Özcan | Design Engineer',
     description:
-      'Senior Product Designer transitioning to design engineering. 7+ years designing enterprise SaaS products at Jotform and Enocta. Building accessible, data-driven products with React, TypeScript, and design systems. From research to production code.',
+      'Meet Oğuzhan Özcan, a Design Engineer who researches, designs, builds, and evaluates enterprise software with React and TypeScript.',
     url: 'https://o10n.design/about-me',
     images: [
       {
         url: 'https://o10n.design/img/og_images/about_me_open_graph.png',
         width: 1200,
         height: 630,
-        alt: 'About Oğuzhan Özcan - Product Designer & Design Engineer - o10n',
+        alt: 'About Oğuzhan Özcan - Design Engineer - o10n',
       },
     ],
     siteName: 'o10n.design',
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About Oğuzhan Özcan | Senior Product Designer → Design Engineer',
+    title: 'About Oğuzhan Özcan | Design Engineer',
     description:
-      'Senior Product Designer transitioning to design engineering. 7+ years designing enterprise SaaS products at Jotform and Enocta. Building accessible, data-driven products with React, TypeScript, and design systems. From research to production code.',
+      'Meet Oğuzhan Özcan, a Design Engineer who researches, designs, builds, and evaluates enterprise software with React and TypeScript.',
     images: ['https://o10n.design/img/og_images/about_me_open_graph.png'],
     creator: '@ouzozcn',
     site: '@ouzozcn',
@@ -59,31 +59,23 @@ export const metadata: Metadata = {
     'Who is Oğuzhan Özcan',
 
     // Current Role
-    'Senior Product Designer',
-    'Product Designer',
     'Design Engineer',
-    'UX Designer',
-    'Self-Taught Designer',
 
     // Company & Experience
-    'Jotform Senior Product Designer',
-    'Jotform Product Designer',
     'Jotform Enterprise',
     '7 Years Experience',
-    'SaaS Product Designer',
+    'SaaS Design Engineer',
     'B2B Product Design',
     'Enterprise Product Design',
 
     // Background
-    'Physics Background Designer',
-    'Career Change to Design',
-    'Designer with Technical Background',
-    'Systems Thinking Designer',
+    'Systems Thinking',
+    'Self-Taught Design',
 
     // Specialization
-    'Accessibility Designer',
-    'Design Systems Designer',
-    'Enterprise UX Designer',
+    'Accessibility',
+    'Design Systems',
+    'Enterprise UX',
     'Design to Code',
     'Frontend Design',
 
@@ -95,15 +87,15 @@ export const metadata: Metadata = {
     'Design Engineering',
 
     // Location & Work Style
-    'Designer in Turkey',
-    'Designer in Ankara',
-    'Remote Product Designer',
-    'Freelance Product Designer',
+    'Design Engineer in Turkey',
+    'Design Engineer in Ankara',
+    'Remote Design Engineer',
+    'Freelance Design Engineer',
 
     // Side Projects
     'Kroma Accessibility',
     'Brifl Design System',
-    'Open Source Designer',
+    'Open Source Design',
     'Design Tools Creator',
 
     // Personal Interests
@@ -160,14 +152,14 @@ export default function AboutMe() {
 
       <div className="PageHero flex flex-col p-8 md:p-32 w-full md:h-[400px] border-b border-stone-900 justify-center items-center gap-4">
         <h1 className="text-4xl text-center font-sans text-stone-900 flex items-center justify-center">
-          Hi, I&apos;m Oğuzhan Özcan
+          Oğuzhan Özcan · Design Engineer
         </h1>
         <h2 className="text-xl text-center font-sans text-stone-900 flex items-center justify-center">
-          Senior Product Designer at Jotform. I started in physics, taught myself design, and
-          somewhere along the way started writing production code too.
+          I&apos;m curious about how things work.
         </h2>
         <h2 className="text-xl text-center font-sans text-stone-900 flex items-center justify-center">
-          Nice to meet you.
+          That curiosity took me into product design and eventually into software engineering.
+          Today, I research, design, build, and evaluate digital products.
         </h2>
       </div>
 
@@ -178,13 +170,12 @@ export default function AboutMe() {
         </div>
         <div className="SectionContent flex flex-col grow-1 w-full md:w-3/4 h-auto p-8 border-b justify-center border-stone-900 gap-4">
           <p className="text-lg font-sans">
-            <b>Senior Product Designer</b> with 7+ years designing enterprise SaaS — currently at
+            <b>Design Engineer</b> with 7+ years designing enterprise SaaS — currently at
             Jotform, previously at Enocta.
           </p>
           <p className="text-lg font-sans">
-            I work across the full product lifecycle: research, strategy, design systems, usability
-            testing, and increasingly — <b>writing the code myself</b> with React, TypeScript,
-            Next.js, and Storybook. This portfolio is built with Next.js 15.
+            I use research and usability testing to guide product decisions. I{' '}
+            <b>build and test interfaces</b> with React, TypeScript, Next.js, and Storybook.
           </p>
           <p className="text-lg font-sans">
             I&apos;ve shipped features used by <b>millions of people</b>: two-factor authentication,
@@ -238,7 +229,7 @@ export default function AboutMe() {
             My first real product role was at Enocta, designing a learning platform used by over 2
             million people across 374 enterprise clients — as the only designer on the team. That
             forced a kind of ownership I&apos;m grateful for. In 2023 I joined Jotform Enterprise,
-            and in January 2026 I was promoted to <b>Senior Product Designer</b>.
+            and in January 2026 I joined the <b>growth team</b>.
           </p>
           <p className="text-lg font-sans">
             The physics background never really left. It just showed up differently — in how I model
@@ -272,9 +263,8 @@ export default function AboutMe() {
           </p>
           <p className="text-lg font-sans">
             Across both, my workflow looks like this: research and SQL analysis, Figma for design,
-            Storybook for documentation, Chromatic for visual regression testing, and increasingly —{' '}
-            <b>React and TypeScript</b> to ship the thing myself. I am not trying to replace
-            engineers. I am trying to close the gap.
+            Storybook for documentation, Chromatic for visual regression testing, and{' '}
+            <b>React and TypeScript</b> to build and ship interfaces.
           </p>
         </div>
       </div>

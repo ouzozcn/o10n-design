@@ -131,11 +131,7 @@ export const metadata: Metadata = {
     'Tooltip Component',
 
     // Core Identity
-    'Product Designer',
     'Design Engineer',
-    'UX Designer',
-    'UI Designer',
-    'UI/UX Designer',
 
     // Specialization
     'Design Systems',

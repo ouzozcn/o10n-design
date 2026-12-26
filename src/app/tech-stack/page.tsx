@@ -102,7 +102,7 @@ export const metadata: Metadata = {
     // Personal Brand
     'Oğuzhan Özcan Tools',
     'Design Engineer Tech Stack',
-    'SaaS Designer Tools',
+    'Design Engineering Tools',
   ].join(', '),
   metadataBase: new URL('https://o10n.design'),
   applicationName: 'o10n.design',
