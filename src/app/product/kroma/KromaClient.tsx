@@ -131,8 +131,8 @@ export default function KromaClient() {
             Color Blindness Accessibility Checker for User Interfaces
           </div>
           <div className="MetaInfoRow flex flex-col md:flex-row w-full px-24 py-4 gap-4 lg:gap-24 justify-center items-center md:items-start">
-            <MetaInfo title="My Role" firstMeta="Product Designer" />
-            <MetaInfo title="Team" firstMeta="1 Product Designer" secondMeta="1 Front-end Dev" />
+            <MetaInfo title="My Role" firstMeta="Design Engineer" />
+            <MetaInfo title="Team" firstMeta="1 Design Engineer" secondMeta="1 Front-end Dev" />
             <MetaInfo title="Timeline" firstMeta="April - July 2023" />
             <MetaInfo title="Toolstack" firstMeta="Figma" secondMeta="Vite + React" />
           </div>
@@ -151,7 +151,7 @@ export default function KromaClient() {
         <SectionTitle title="Problem" />
         <div className="SectionContent font-normal px-4 py-4 md:px-16 md:py-8 items-center justify-center text-start text-stone-900 text-lg gap-4">
           <p>
-            As a product designer, I often struggled to validate how my UI designs appeared to users
+            As a Design Engineer, I often struggled to validate how my UI designs appeared to users
             with color blindness. While existing tools like Stark and AXE Tools offered simulation
             features, they were usually locked behind paywalls or had limitations like 10-screen
             caps on free plans. I needed something faster, more accessible, and limitless — not just

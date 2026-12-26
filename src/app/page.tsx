@@ -2,16 +2,16 @@ import type { Metadata } from 'next';
 import HomeClient from './HomeClient';
 
 export const metadata: Metadata = {
-  title: 'Oğuzhan Özcan | Product Designer & Design Engineer',
+  title: 'Oğuzhan Özcan | Design Engineer',
   description:
-    'Product designer and design engineer specializing in B2B SaaS products, design systems, and accessibility. I bridge design and development with research-driven solutions, scalable components, and developer-friendly handoffs. Currently at Jotform Enterprise.',
+    'Oğuzhan Özcan is a Design Engineer who researches, designs, builds, and evaluates accessible enterprise software and design systems.',
   alternates: {
     canonical: 'https://o10n.design',
   },
   openGraph: {
-    title: 'Oğuzhan Özcan | Product Designer & Design Engineer',
+    title: 'Oğuzhan Özcan | Design Engineer',
     description:
-      'Product designer and design engineer specializing in B2B SaaS products, design systems, and accessibility. I bridge design and development with research-driven solutions, scalable components, and developer-friendly handoffs. Currently at Jotform Enterprise.',
+      'Oğuzhan Özcan is a Design Engineer who researches, designs, builds, and evaluates accessible enterprise software and design systems.',
     url: 'https://o10n.design',
     type: 'website',
     images: [
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         url: 'https://o10n.design/img/og_images/o10n_open_graph.png',
         width: 1200,
         height: 630,
-        alt: 'Oğuzhan Özcan - Product Designer & Design Engineer Portfolio - o10n',
+        alt: 'Oğuzhan Özcan - Design Engineer Portfolio - o10n',
       },
     ],
     siteName: 'o10n.design',
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Oğuzhan Özcan | Product Designer & Design Engineer',
+    title: 'Oğuzhan Özcan | Design Engineer',
     description:
-      'Product designer and design engineer specializing in B2B SaaS products, design systems, and accessibility. I bridge design and development with research-driven solutions, scalable components, and developer-friendly handoffs. Currently at Jotform Enterprise.',
+      'Oğuzhan Özcan is a Design Engineer who researches, designs, builds, and evaluates accessible enterprise software and design systems.',
     images: ['https://o10n.design/img/og_images/o10n_open_graph.png'],
     creator: '@ouzozcn',
     site: '@ouzozcn',
@@ -65,10 +65,7 @@ export const metadata: Metadata = {
   },
   keywords: [
     // Core Identity
-    'Product Designer',
     'Design Engineer',
-    'UX Designer',
-    'UI/UX Designer',
 
     // Specialization
     'SaaS Product Design',
@@ -118,10 +115,9 @@ export const metadata: Metadata = {
     'o10n.design',
 
     // Location & Work Style
-    'Remote Product Designer',
-    'Turkey UX Designer',
-    'Ankara Designer',
-    'Freelance Product Designer',
+    'Remote Design Engineer',
+    'Design Engineer in Ankara',
+    'Freelance Design Engineer',
   ].join(', '),
   category: 'portfolio',
   classification: 'Design Portfolio',

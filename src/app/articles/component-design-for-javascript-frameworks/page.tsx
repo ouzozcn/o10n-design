@@ -217,7 +217,7 @@ export const jsonLd = {
     '@type': 'Person',
     name: 'Oğuzhan Özcan',
     url: 'https://o10n.design',
-    jobTitle: 'Product Designer',
+    jobTitle: 'Design Engineer',
     worksFor: {
       '@type': 'Organization',
       name: 'Jotform',

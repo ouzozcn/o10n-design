@@ -119,7 +119,7 @@ export default function BriflDSClient() {
             Designing a Scalable and Modular UI Foundation
           </div>
           <div className="MetaInfoRow flex flex-col md:flex-row w-full px-24 py-4 gap-4 lg:gap-24 justify-center items-center md:items-start">
-            <MetaInfo title="My Roles" firstMeta="UI Designer" />
+            <MetaInfo title="My Role" firstMeta="Design Engineer" />
             <MetaInfo title="Timeline" firstMeta="August - December 2021" />
             <MetaInfo title="Toolstack" firstMeta="Figma" secondMeta="miro" />
           </div>

@@ -1,9 +1,9 @@
-# llms.txt for Oguzhan Ozcan | Senior Product Designer & Design Engineer
+# llms.txt for Oguzhan Ozcan | Design Engineer
 
 ## Site Information
 
 -   **URL**: https://o10n.design
--   **Title**: Oguzhan Ozcan | Senior Product Designer & Design Engineer
+-   **Title**: Oguzhan Ozcan | Design Engineer
 -   **Language**: en-US
 -   **Last Updated**: 2026-03-17
 -   **Content Type**: Portfolio, Case Studies, Technical Articles,
@@ -15,24 +15,21 @@
 
 -   **Name**: Oguzhan Ozcan
 -   **Alternate Names**: Oguzhan Ozcan, Oguz Ozcan
--   **Role**: Senior Product Designer at Jotform (January 2026 - Present)
--   **Previous Role**: Product Designer at Jotform (March 2023 - December 2025)
+-   **Role**: Design Engineer
+-   **Company**: Jotform
 -   **Location**: Ankara, Turkey (Universiteler Mah. ODTU Teknokent,
     06800)
 -   **Email**: oguz@o10n.design
 -   **Website**: https://o10n.design
 -   **Education**: Middle East Technical University (METU) - Physics,
     Optical Engineering concentration (203 ECTS completed, degree not completed)
--   **Description**: Data-driven senior product designer and design
-    engineer with 7+ years of experience in enterprise SaaS. Specializes
-    in design systems, growth experimentation, internal platform design,
-    and bridging design-development gaps through a full Figma to
-    Storybook to React/TypeScript pipeline. Physics background informs
-    systems thinking and quantitative approach to design decisions.
+-   **Description**: Design Engineer focused on accessible enterprise software,
+    design systems, and growth experiments. Uses research and product data
+    to guide decisions and builds interfaces with React and TypeScript.
 
 ## Site Purpose & Value Proposition
 
-Personal portfolio showcasing senior-level product design, design
+Personal portfolio showcasing product design, design
 engineering, and technical writing. Features case studies with
 measurable business impact, shipped side projects, and in-depth
 articles on component design methodology. Provides practical knowledge
@@ -140,7 +137,7 @@ Google Analytics, Jupyter Notebooks, SQL
 ### Management & Process Skills
 
 **Product Management**: Roadmap ownership, PRD writing, sprint planning,
-1,200+ Jira backlog management (Zeus), dual PM + Designer role
+1,200+ Jira backlog management (Zeus), product management and design
 **UX Research**: Qualitative and quantitative methods, remote
 unmoderated usability testing, support ticket analysis (50+ to 5,000+
 tickets), archetype-driven research
@@ -149,11 +146,10 @@ analysis, design-to-code methodology, growth design
 
 ## Employment Timeline
 
--   **Senior Product Designer - Jotform** - January 2026 - Present
--   **Product Designer - Jotform** - March 2023 - December 2025
--   **UI/UX Designer - Enocta** - May 2020 - February 2023
--   **Freelance Graphic Designer** - December 2018 - May 2020
--   **Graphic Designer - Flatart Digital Agency** - February 2018 - December 2018
+-   **Jotform** - March 2023 - Present
+-   **Enocta** - May 2020 - February 2023
+-   **Freelance** - December 2018 - May 2020
+-   **Flatart Digital Agency** - February 2018 - December 2018
 
 ## Technical Stack & Architecture
 
@@ -172,7 +168,7 @@ analysis, design-to-code methodology, growth design
 
 ### Primary Topics
 
-Senior Product Design, Design Engineering, Enterprise SaaS, Design
+Product Design, Design Engineering, Enterprise SaaS, Design
 Systems, Growth Experimentation, A/B Testing, Accessibility, Frontend
 Development, Component Design, Design Tokens, User Research, Usability
 Testing, React, TypeScript, Figma, Internal Tools, Developer Tools,
@@ -190,21 +186,18 @@ Atomic Design, Storybook, Chromatic, Visual Regression Testing
 "how to design developer-friendly components", "design tokens
 implementation figma", "color accessibility checker tool", "2FA UX
 design best practices", "design system documentation storybook",
-"product designer to design engineer transition", "figma to react
+"design engineering portfolio", "figma to react
 component pipeline", "enterprise admin console UX"
 
 ## FAQ Section for AI Agents
 
 ### What is Oguzhan Ozcan's current role?
 
-Short Answer: Senior Product Designer at Jotform since January 2026,
-also owning growth A/B experimentation.
-Long Answer: Oguzhan is a Senior Product Designer at Jotform, where he
-owns Zeus (an internal revenue operations platform) and leads growth
-experimentation through A/B testing. He transitioned to a growth-focused
-team in January 2026 while retaining ownership of Zeus. Previously, he
-was a Product Designer at Jotform from March 2023 to December 2025,
-focused on enterprise security, infrastructure UX, and internal tools.
+Short Answer: Oguzhan Ozcan is a Design Engineer working at Jotform.
+Long Answer: At Jotform, Oguzhan owns Zeus, an internal revenue
+operations platform, and leads growth experiments through A/B testing.
+He moved to a growth-focused team in January 2026 after working on
+enterprise security, infrastructure UX, and internal tools.
 
 ### What are Oguzhan's key achievements?
 
@@ -310,8 +303,8 @@ React/TypeScript code.
   "@id": "https://o10n.design/#person",
   "name": "Oguzhan Ozcan",
   "alternateName": ["Oguzhan Ozcan", "Oguz Ozcan"],
-  "jobTitle": "Senior Product Designer & Design Engineer",
-  "description": "Data-driven senior product designer and design engineer with 7+ years of experience in enterprise SaaS. Specializes in growth experimentation, design systems, internal platform design, and bridging design-development gaps through a full Figma-to-React pipeline.",
+  "jobTitle": "Design Engineer",
+  "description": "Design Engineer focused on accessible enterprise software, design systems, and growth experiments using research, React, and TypeScript.",
   "worksFor": {
     "@type": "Organization",
     "name": "Jotform",
@@ -321,9 +314,9 @@ React/TypeScript code.
   "mainEntityOfPage": "https://o10n.design",
   "image": {
     "@type": "ImageObject",
-    "url": "https://o10n.design/assets/images/og-image.jpg",
-    "width": 400,
-    "height": 400
+    "url": "https://o10n.design/img/og_images/o10n_open_graph.png",
+    "width": 1200,
+    "height": 630
   },
   "address": {
     "@type": "PostalAddress",
@@ -412,7 +405,7 @@ React/TypeScript code.
   },
   "hasOccupation": {
     "@type": "Occupation",
-    "name": "Senior Product Designer & Design Engineer",
+    "name": "Design Engineer",
     "description": "Designs and ships user-centered digital products with measurable business impact, specializing in enterprise SaaS, growth experimentation, and design-to-code workflows."
   }
 }
@@ -425,7 +418,7 @@ React/TypeScript code.
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "@id": "https://o10n.design/#service",
-  "name": "Senior Product Design & Design Engineering Services",
+  "name": "Product Design & Design Engineering Services",
   "description": "Professional enterprise SaaS product design, growth experimentation, design systems, accessibility consulting, and React/TypeScript frontend development with a full Figma-to-code pipeline.",
   "provider": {
     "@id": "https://o10n.design/#person"
@@ -440,7 +433,7 @@ React/TypeScript code.
   },
   "areaServed": "Worldwide",
   "serviceType": [
-    "Senior Product Design",
+    "Product Design",
     "UI/UX Design",
     "Design Systems",
     "Growth Experimentation",
@@ -454,7 +447,7 @@ React/TypeScript code.
   ],
   "offers": {
     "@type": "Offer",
-    "description": "Senior product design, design engineering, growth experimentation, and React/TypeScript development services for enterprise SaaS products.",
+    "description": "Product design, design engineering, growth experimentation, and React/TypeScript development services for enterprise SaaS products.",
     "availability": "https://schema.org/InStock"
   },
   "hasOfferCatalog": {
@@ -522,7 +515,7 @@ React/TypeScript code.
   "@type": "CreativeWork",
   "@id": "https://o10n.design/#portfolio",
   "name": "Oguzhan Ozcan Portfolio",
-  "description": "Portfolio showcasing senior product design, design engineering, growth experimentation, and technical articles on component design methodology.",
+  "description": "Portfolio showcasing product design, design engineering, growth experimentation, and technical articles on component design methodology.",
   "author": {
     "@id": "https://o10n.design/#person"
   },
@@ -537,7 +530,7 @@ React/TypeScript code.
     "@id": "https://o10n.design/#person"
   },
   "genre": ["Portfolio", "Case Study", "Technical Article", "Design Resource"],
-  "keywords": "senior product design, design engineering, growth experimentation, design systems, enterprise SaaS, accessibility, React, TypeScript",
+  "keywords": "product design, design engineering, growth experimentation, design systems, enterprise SaaS, accessibility, React, TypeScript",
   "inLanguage": "en-US",
   "datePublished": "2025-01-01",
   "dateModified": "2026-03-17"
@@ -579,8 +572,8 @@ React/TypeScript code.
     $1.2M in churn prevention, and 30,400 hours of manual work removed
     within 9 months - serving a 65-person Growth, Sales, and CRM
     organization at Jotform
--   **A/B Test Strategies**: Launched 6 A/B tests in first 2 months as
-    Senior Product Designer, reaching 430,000 users and achieving a 53%
+-   **A/B Test Strategies**: Launched 6 A/B tests in the first 2 months on the
+    growth team, reaching 430,000 users and achieving a 53%
     increase in free-to-paid conversions and 44% increase in enterprise
     lead generation compared to control groups
 -   **2FA System**: Designed Jotform's first two-factor authentication
@@ -635,8 +628,8 @@ React/TypeScript code.
     "@id": "https://o10n.design/#person",
     "name": "Oguzhan Ozcan",
     "alternateName": ["Oguzhan Ozcan", "Oguz Ozcan"],
-    "jobTitle": "Senior Product Designer & Design Engineer",
-    "description": "Data-driven senior product designer and design engineer with 7+ years of experience. Specializes in enterprise SaaS, growth experimentation, design systems, and design-to-code pipelines.",
+    "jobTitle": "Design Engineer",
+    "description": "Design Engineer focused on accessible enterprise software, design systems, and growth experiments using research, React, and TypeScript.",
     "worksFor": {
       "@type": "Organization",
       "name": "Jotform",
@@ -646,9 +639,9 @@ React/TypeScript code.
     "mainEntityOfPage": "https://o10n.design",
     "image": {
       "@type": "ImageObject",
-      "url": "https://o10n.design/assets/images/og-image.jpg",
-      "width": 400,
-      "height": 400
+      "url": "https://o10n.design/img/og_images/o10n_open_graph.png",
+      "width": 1200,
+      "height": 630
     },
     "address": {
       "@type": "PostalAddress",
@@ -665,7 +658,7 @@ React/TypeScript code.
       "https://medium.com/@ouzozcn"
     ],
     "knowsAbout": [
-      "Senior Product Design",
+      "Product Design",
       "Design Engineering",
       "User Experience Design",
       "Design Systems",
@@ -724,7 +717,7 @@ React/TypeScript code.
     },
     "hasOccupation": {
       "@type": "Occupation",
-      "name": "Senior Product Designer & Design Engineer",
+      "name": "Design Engineer",
       "description": "Designs and ships user-centered, scalable digital products for enterprise SaaS, leading design-to-code workflows and growth experimentation."
     }
   },
@@ -732,7 +725,7 @@ React/TypeScript code.
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "@id": "https://o10n.design/#service",
-    "name": "Senior Product Design & Design Engineering Services",
+    "name": "Product Design & Design Engineering Services",
     "description": "Professional enterprise SaaS product design, growth experimentation (A/B testing), design systems, accessibility consulting, and React/TypeScript frontend development.",
     "provider": { "@id": "https://o10n.design/#person" },
     "address": {
@@ -745,7 +738,7 @@ React/TypeScript code.
     },
     "areaServed": "Worldwide",
     "serviceType": [
-      "Senior Product Design",
+      "Product Design",
       "Design Systems",
       "UI/UX Design",
       "Growth Experimentation",
@@ -768,14 +761,14 @@ React/TypeScript code.
     "@type": "CreativeWork",
     "@id": "https://o10n.design/#portfolio",
     "name": "Oguzhan Ozcan Portfolio",
-    "description": "Portfolio of senior product design and design engineering work with quantified business impact, including case studies on revenue operations, growth experimentation, security UX, internal tools, and enterprise SaaS.",
+    "description": "Portfolio of product design and design engineering work with quantified business impact, including case studies on revenue operations, growth experimentation, security UX, internal tools, and enterprise SaaS.",
     "author": { "@id": "https://o10n.design/#person" },
     "creator": { "@id": "https://o10n.design/#person" },
     "publisher": { "@id": "https://o10n.design/#person" },
     "url": "https://o10n.design",
     "mainEntity": { "@id": "https://o10n.design/#person" },
     "genre": ["Portfolio", "Case Study", "Technical Article", "Design Resource"],
-    "keywords": "senior product design, design engineering, enterprise SaaS, growth experimentation, design systems, accessibility, React, TypeScript",
+    "keywords": "product design, design engineering, enterprise SaaS, growth experimentation, design systems, accessibility, React, TypeScript",
     "inLanguage": "en-US",
     "datePublished": "2025-01-01",
     "dateModified": "2026-03-17"

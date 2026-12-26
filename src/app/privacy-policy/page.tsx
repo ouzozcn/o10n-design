@@ -69,7 +69,7 @@ export default function PrivacyPolicy() {
               Privacy Notice
             </li>
             <li>
-              Use Digital Product Design Services. As a product designer and design engineer, I
+              Use Digital Product Design Services. As a Design Engineer, I
               provide both individuals and businesses with digital product design services.
             </li>
             <li>Engage with us in other related ways, including any sales, marketing, or events</li>

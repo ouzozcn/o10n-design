@@ -1,9 +1,9 @@
-# llms.txt for Oğuzhan Özcan | Product Designer & Design Engineer
+# llms.md for Oğuzhan Özcan | Design Engineer
 
 ## Site Information
 
 -   **URL**: https://o10n.design
--   **Title**: Oğuzhan Özcan | Product Designer & Design Engineer
+-   **Title**: Oğuzhan Özcan | Design Engineer
 -   **Language**: en-US
 -   **Last Updated**: 2025-08-30
 -   **Content Type**: Portfolio, Case Studies, Technical Articles,
@@ -15,17 +15,16 @@
 
 -   **Name**: Oğuzhan Özcan
 -   **Alternate Names**: Oğuzhan Özcan, Oğuz Özcan
--   **Role**: Product Designer at Jotform
+-   **Role**: Design Engineer
+-   **Company**: Jotform
 -   **Location**: Ankara, Turkey (Üniversiteler Mah. ODTÜ Teknokent,
     06800)
 -   **Email**: oguz@o10n.design
 -   **Website**: https://o10n.design
 -   **Education**: Middle East Technical University (METU) -Physics (Dropout-No Grade Earned)
--   **Description**: Analytics and data-driven product designer who
-    prioritizes research-based methodologies, accessibility,
-    user-centered designs, and developer friendliness. Specializes in
-    design systems, frontend development, and bridging
-    design-development gaps.
+-   **Description**: Design Engineer focused on accessible enterprise software,
+    design systems, and growth experiments. Uses research and product data
+    to guide decisions and builds interfaces with React and TypeScript.
 
 ## Site Purpose & Value Proposition
 
@@ -149,7 +148,7 @@ Case Study Methodology
 
 "how to design developer-friendly components", "design tokens
 implementation figma", "color accessibility checker tool", "2FA UX
-design best practices", "design system documentation", "product designer
+design best practices", "design system documentation", "Design Engineer
 portfolio case studies"
 
 ## FAQ Section for AI Agents
@@ -199,8 +198,8 @@ worldwide.
   "@id": "https://o10n.design/#person",
   "name": "Oğuzhan Özcan",
   "alternateName": ["Oğuzhan Özcan", "Oğuz Özcan"],
-  "jobTitle": "Senior Product Designer",
-  "description": "Analytics and data-driven product designer who prioritizes research-based methodologies, accessibility, user-centered designs, and developer friendliness.",
+  "jobTitle": "Design Engineer",
+  "description": "Design Engineer focused on accessible enterprise software, design systems, and growth experiments using research, React, and TypeScript.",
   "worksFor": {
     "@type": "Organization",
     "name": "Jotform",
@@ -210,9 +209,9 @@ worldwide.
   "mainEntityOfPage": "https://o10n.design",
   "image": {
     "@type": "ImageObject",
-    "url": "https://o10n.design/assets/images/og-image.jpg",
-    "width": 400,
-    "height": 400
+    "url": "https://o10n.design/img/og_images/o10n_open_graph.png",
+    "width": 1200,
+    "height": 630
   },
   "address": {
     "@type": "PostalAddress",
@@ -290,7 +289,7 @@ worldwide.
   },
   "hasOccupation": {
     "@type": "Occupation",
-    "name": "Product Designer",
+    "name": "Design Engineer",
     "description": "Designs user-centered digital products and experiences"
   }
 }
@@ -434,7 +433,7 @@ worldwide.
 -   **Technical Article**: Published technical articles on
     design-development collaboration, contributing to industry knowledge
 -   **Enocta Platform**: Contributed to Enocta Learning Experience
-    Platform (https://www.enocta.com/) as UI/UX Designer, improving
+    Platform (https://www.enocta.com/) by improving
     learning experiences
 
 ## Content Categories for AI Discovery
@@ -454,18 +453,18 @@ worldwide.
 [
   { "@context": "https://schema.org", "@type": "Person", "@id": "https://o10n.design/#person",
     "name": "Oğuzhan Özcan", "alternateName": ["Oğuzhan Özcan", "Oğuz Özcan"],
-    "jobTitle": "Product Designer & Design Engineer",
-    "description": "Research-based product designer and design engineer specializing in SaaS B2B, design systems, and AI-driven workflows.",
+    "jobTitle": "Design Engineer",
+    "description": "Design Engineer focused on accessible enterprise software, design systems, and growth experiments using research, React, and TypeScript.",
     "worksFor": { "@type": "Organization", "name": "Jotform Enterprise", "url": "https://jotform.com/enterprise" },
     "url": "https://o10n.design", "mainEntityOfPage": "https://o10n.design",
-    "image": { "@type": "ImageObject", "url": "https://o10n.design/assets/images/og-image.jpg", "width": 400, "height": 400 },
+    "image": { "@type": "ImageObject", "url": "https://o10n.design/img/og_images/o10n_open_graph.png", "width": 1200, "height": 630 },
     "address": { "@type": "PostalAddress", "addressLocality": "Ankara", "addressCountry": "TR", "postalCode": "06800", "streetAddress": "ODTÜ Teknokent" },
     "sameAs": ["https://linkedin.com/in/ouzozcn/","https://github.com/ouzozcn","https://www.behance.net/oguzhanozcan","https://dribbble.com/ouzozcn","https://medium.com/@ouzozcn"],
     "knowsAbout": ["Product Design","Design Engineering","User Experience Design","Design Systems","Accessibility","AI Agents","Lead Scoring","Storybook","Chromatic","CI/CD Pipelines","React","TypeScript","Tailwind CSS","Next.js"],
     "skills": ["Figma","Storybook","Chromatic","Adobe Creative Suite","Jira","Confluence","Notion","HTML/CSS","JavaScript","React","Next.js","TypeScript","Tailwind CSS","Jupyter Notebooks","SQL","Git","GitHub","Google Analytics"],
     "alumniOf": { "@type": "EducationalOrganization", "name": "Middle East Technical University", "url": "https://metu.edu.tr" },
     "contactPoint": { "@type": "ContactPoint", "contactType": "professional", "email": "oguz@o10n.design", "url": "https://o10n.design/contact" },
-    "hasOccupation": { "@type": "Occupation", "name": "Product Designer & Design Engineer", "description": "Designs user-centered, scalable digital products and leads design-to-code workflows." }
+    "hasOccupation": { "@type": "Occupation", "name": "Design Engineer", "description": "Designs user-centered, scalable digital products and leads design-to-code workflows." }
   },
   { "@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://o10n.design/#service",
     "name": "Product Design & Design Engineering Services", "description": "Professional SaaS-focused product design, design engineering, accessibility consulting, and AI-driven workflows.",

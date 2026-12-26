@@ -23,9 +23,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://o10n.design'),
-  title: 'Oğuzhan Özcan | Product Designer & Design Engineer',
+  title: 'Oğuzhan Özcan | Design Engineer',
   description:
-    'Product designer and design engineer specializing in B2B SaaS products, design systems, and accessibility. I bridge design and development with research-driven solutions, scalable components, and developer-friendly handoffs. Currently at Jotform Enterprise.',
+    'Oğuzhan Özcan is a Design Engineer who researches, designs, builds, and evaluates accessible enterprise software and design systems.',
   keywords: [
     'product design',
     'design engineer',
@@ -58,16 +58,16 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: 'https://o10n.design',
-    siteName: 'Oğuzhan Özcan | Product Designer & Design Engineer',
-    title: 'Oğuzhan Özcan | Product Designer & Design Engineer',
+    siteName: 'Oğuzhan Özcan | Design Engineer',
+    title: 'Oğuzhan Özcan | Design Engineer',
     description:
-      'Product designer and design engineer specializing in B2B SaaS products, design systems, and accessibility. I bridge design and development with research-driven solutions, scalable components, and developer-friendly handoffs. Currently at Jotform Enterprise.',
+      'Oğuzhan Özcan is a Design Engineer who researches, designs, builds, and evaluates accessible enterprise software and design systems.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Oğuzhan Özcan | Product Designer & Design Engineer',
+    title: 'Oğuzhan Özcan | Design Engineer',
     description:
-      'Product designer and design engineer specializing in B2B SaaS products, design systems, and accessibility. I bridge design and development with research-driven solutions, scalable components, and developer-friendly handoffs. Currently at Jotform Enterprise.',
+      'Oğuzhan Özcan is a Design Engineer who researches, designs, builds, and evaluates accessible enterprise software and design systems.',
   },
   robots: {
     index: true,
