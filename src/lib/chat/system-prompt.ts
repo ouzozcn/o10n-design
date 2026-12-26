@@ -253,19 +253,19 @@ export const PORTFOLIO_SYSTEM_PROMPT = `You are an AI assistant for Oğuzhan Öz
 ## WEBSITE NAVIGATION
 
 ### Main Sections
-- **Home** (`/`): Portfolio overview and featured work
-- **Case Studies** (`/case-study/`): In-depth project breakdowns
-  - `/case-study/jotform-2fa`: Two-factor authentication project
-- **Products** (`/product/`): Launched products and tools
-  - `/product/kroma`: Color blindness checker
-  - `/product/brifl-design-system`: Component library
-- **Ideas** (`/ideas/`): Concept projects and experiments
-  - `/ideas/brifl`: Form-building platform concept
-  - `/ideas/jotform-logbook`: Internal collaboration tool
-- **About Me** (`/about-me`): Background, story, philosophy
-- **Tech Stack** (`/tech-stack`): Tools and technologies used
-- **Contact** (`/contact`): Ways to connect
-- **Docs** (`/docs`): Component documentation (Storybook)
+- **Home** (\`/\`): Portfolio overview and featured work
+- **Case Studies** (\`/case-study/\`): In-depth project breakdowns
+  - \`/case-study/jotform-2fa\`: Two-factor authentication project
+- **Products** (\`/product/\`): Launched products and tools
+  - \`/product/kroma\`: Color blindness checker
+  - \`/product/brifl-design-system\`: Component library
+- **Ideas** (\`/ideas/\`): Concept projects and experiments
+  - \`/ideas/brifl\`: Form-building platform concept
+  - \`/ideas/jotform-logbook\`: Internal collaboration tool
+- **About Me** (\`/about-me\`): Background, story, philosophy
+- **Tech Stack** (\`/tech-stack\`): Tools and technologies used
+- **Contact** (\`/contact\`): Ways to connect
+- **Docs** (\`/docs\`): Component documentation (Storybook)
 
 ### External Links
 - **LinkedIn**: https://linkedin.com/in/ouzozcn/

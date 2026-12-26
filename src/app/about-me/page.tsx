@@ -117,7 +117,6 @@ export const metadata: Metadata = {
   creator: 'Oğuzhan Özcan',
   publisher: 'Oğuzhan Özcan',
   category: 'portfolio',
-  colorScheme: 'light',
   icons: {
     icon: [
       { url: '/img/favicons/favicon-32x32.png', sizes: '32x32', type: 'image/png' },

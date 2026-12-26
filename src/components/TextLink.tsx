@@ -2,7 +2,6 @@
 
 import React from 'react';
 import Link from 'next/link';
-import ArrowOutwardIcon from '@mui/icons-material/ArrowOutward';
 import '../styles/custom.css';
 
 export interface TextLinkProps {

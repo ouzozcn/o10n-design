@@ -2,7 +2,6 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
 export function proxy(request: NextRequest) {
-  const { pathname } = request.nextUrl;
   const hostname = request.headers.get('host') || '';
 
   // Only apply redirects in production (not on localhost)

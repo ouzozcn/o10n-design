@@ -1,7 +1,5 @@
-import React from 'react';
 import type { Meta, StoryObj } from '@storybook/react';
 import Hauscard from '../components/Hauscard';
-import Tag from '../components/Tag';
 
 const meta: Meta<typeof Hauscard> = {
   title: 'Components / Hauscard',

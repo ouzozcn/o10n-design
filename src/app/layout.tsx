@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Space_Grotesk } from 'next/font/google';
 import { Analytics as VercelAnalytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
@@ -15,7 +15,14 @@ const projectId = 'up83tvx4g2';
 
 Clarity.init(projectId);
 
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  colorScheme: 'light',
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL('https://o10n.design'),
   title: 'Oğuzhan Özcan | Product Designer & Design Engineer',
   description:
     'Product designer and design engineer specializing in B2B SaaS products, design systems, and accessibility. I bridge design and development with research-driven solutions, scalable components, and developer-friendly handoffs. Currently at Jotform Enterprise.',
@@ -73,7 +80,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  viewport: 'width=device-width, initial-scale=1',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

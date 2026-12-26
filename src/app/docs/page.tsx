@@ -32,7 +32,6 @@ export const metadata: Metadata = {
   authors: [{ name: 'Oğuzhan Özcan', url: 'https://o10n.design/about-me' }],
   creator: 'Oğuzhan Özcan',
   publisher: 'Oğuzhan Özcan',
-  colorScheme: 'light',
   icons: {
     icon: 'https://o10n.design/img/favicons/favicon-32x32.png',
     shortcut: 'https://o10n.design/img/favicons/favicon-32x32.png',
@@ -40,22 +39,7 @@ export const metadata: Metadata = {
   },
 };
 
-const structuredData = {
-  '@context': 'https://schema.org',
-  '@type': 'TechArticle',
-  headline: 'Component Documentation with Storybook and Chromatic',
-  description: 'Interactive component library documentation bridging design and development',
-  author: {
-    '@type': 'Person',
-    name: 'Oğuzhan Özcan',
-  },
-  keywords:
-    'UI Components, Button Component, Tag Component, Chip Component, Dropdown Component, Card Component, Section Divider Component, Storybook, Chromatic, Component Library, Design System, Documentation',
-  url: 'https://o10n.design/docs',
-};
-
 export default function DocsPage() {
   // Redirect to /docs/index.html (the Storybook entry point)
   redirect('/docs/index.html');
-  return null;
 }

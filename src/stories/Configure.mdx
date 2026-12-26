@@ -1,45 +1,49 @@
-import { Meta } from "@storybook/addon-docs/blocks";
-import Image from "next/image";
+import { Meta } from '@storybook/addon-docs/blocks';
+import Image from 'next/image';
 
-import Github from "./assets/github-basic.svg";
-import Behance from "./assets/behance-basic.svg";
-import LinkedIn from "./assets/linkedin-basic.svg";
-import Dribbble from "./assets/dribble-basic.svg";
-import StoryProps from "./assets/storybook-props.png";
-import StoryTokens from "./assets/storybook-tokens.png";
-import LogoStorybook from "./assets/logo-storybook.png";
-import LogoChromatic from "./assets/logo-chromatic.png";
-import LogoNext from "./assets/logo-next.png";
-import LogoTypescript from "./assets/logo-ts.png";
-import LogoTailwind from "./assets/logo-tailwind.png";
-export const RightArrow = () => <svg 
-    viewBox="0 0 14 14" 
-    width="8px" 
-    height="14px" 
-    style={{ 
+import Github from './assets/github-basic.svg';
+import Behance from './assets/behance-basic.svg';
+import LinkedIn from './assets/linkedin-basic.svg';
+import Dribbble from './assets/dribble-basic.svg';
+import StoryProps from './assets/storybook-props.png';
+import StoryTokens from './assets/storybook-tokens.png';
+import LogoStorybook from './assets/logo-storybook.png';
+import LogoChromatic from './assets/logo-chromatic.png';
+import LogoNext from './assets/logo-next.png';
+import LogoTypescript from './assets/logo-ts.png';
+import LogoTailwind from './assets/logo-tailwind.png';
+export const RightArrow = () => (
+  <svg
+    viewBox="0 0 14 14"
+    width="8px"
+    height="14px"
+    style={{
       marginLeft: '4px',
       display: 'inline-block',
       shapeRendering: 'inherit',
       verticalAlign: 'middle',
       fill: 'currentColor',
-      'path fill': 'currentColor'
+      'path fill': 'currentColor',
     }}
->
-  <path d="m11.1 7.35-5.5 5.5a.5.5 0 0 1-.7-.7L10.04 7 4.9 1.85a.5.5 0 1 1 .7-.7l5.5 5.5c.2.2.2.5 0 .7Z" />
-</svg>
+  >
+    <path d="m11.1 7.35-5.5 5.5a.5.5 0 0 1-.7-.7L10.04 7 4.9 1.85a.5.5 0 1 1 .7-.7l5.5 5.5c.2.2.2.5 0 .7Z" />
+  </svg>
+);
 
-<Meta title="About This Docs" />
+<Meta title="o10n Documentation" />
 
 <div className="sb-container">
   <div className='sb-section-title'>
-    # About This Docs
+    # About o10n Documentation
 
-   Welcome to the component library of my personal portfolio, built with <b>Storybook</b> and powered by <b>Chromatic</b>. This space is designed not just to present UI components, but to serve as a comprehensive documentation hub for both designers and developers.
+Welcome to the component library of my personal portfolio, built with <b>Storybook</b> and powered by <b>Chromatic</b>. This space is designed not just to present UI components, but to serve as a comprehensive documentation hub for both designers and developers.
+
   </div>
   <div className='sb-section-title'>
     ## Purpose
 
-   As a Product Designer and Design Engineer, my goal goes beyond static handoff methods like Figma or Zeplin. I use Storybook and Chromatic to bridge the gap between design and development by:
+As a Product Designer and Design Engineer, my goal goes beyond static handoff methods like Figma or Zeplin. I use Storybook and Chromatic to bridge the gap between design and development by:
+
   </div>
   <div className='list'>
     <ul>
@@ -59,6 +63,7 @@ export const RightArrow = () => <svg
     ## What I'm doing with Storybook
 
     I'm using Storybook to document my components and to make sure that the components are consistent and easy to use.
+
   </div>
 
   <div className="sb-section">
@@ -95,12 +100,12 @@ export const RightArrow = () => <svg
   </div>
 </div>
 
-
 <div className="sb-container">
 <div className='sb-section-title'>
     ## Tech Stack
 
-   I am able to build this project with the following technologies:
+I am able to build this project with the following technologies:
+
   </div>
 <div className="sb-features-grid">
     <div className="sb-grid-item">
@@ -190,7 +195,8 @@ export const RightArrow = () => <svg
 <div className='sb-section-title'>
     ## Let's connect
 
-   I'm always looking for new opportunities and collaborations. Feel free to connect with me on LinkedIn or GitHub.
+I'm always looking for new opportunities and collaborations. Feel free to connect with me on LinkedIn or GitHub.
+
   </div>
 <div className="sb-section sb-socials">
     <div className="sb-section-item">
@@ -210,12 +216,12 @@ export const RightArrow = () => <svg
       >Follow on GitHub<RightArrow /></a>
     </div>
     <div className="sb-section-item">
-      <Image 
+      <Image
         width={33}
         height={32}
         layout="fixed"
-        src={LinkedIn} 
-        alt="LinkedIn logo" 
+        src={LinkedIn}
+        alt="LinkedIn logo"
         className="sb-explore-image"
       />
       <div>
@@ -228,12 +234,12 @@ export const RightArrow = () => <svg
       </div>
     </div>
     <div className="sb-section-item">
-      <Image 
+      <Image
         width={32}
         height={32}
         layout="fixed"
-        src={Behance} 
-        alt="Behance logo" 
+        src={Behance}
+        alt="Behance logo"
         className="sb-explore-image"
       />
       <div>
@@ -246,12 +252,12 @@ export const RightArrow = () => <svg
       </div>
     </div>
     <div className="sb-section-item">
-      <Image 
+      <Image
         width={33}
         height={32}
         layout="fixed"
-        src={Dribbble} 
-        alt="Dribbble logo" 
+        src={Dribbble}
+        alt="Dribbble logo"
         className="sb-explore-image"
       />
       <p>Follow my work on Dribbble</p>
@@ -261,6 +267,7 @@ export const RightArrow = () => <svg
           target="_blank"
         >Follow on Dribbble<RightArrow /></a>
     </div>
+
 </div>
 
 <style>
