@@ -44,7 +44,6 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  colorScheme: 'light',
   icons: {
     icon: [
       { url: '/img/favicons/favicon-32x32.png', sizes: '32x32', type: 'image/png' },

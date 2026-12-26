@@ -1,41 +1,32 @@
-# o10n.dev
-[![Storybook](https://cdn.jsdelivr.net/gh/storybookjs/brand@main/badge/badge-storybook.svg)](https://o10n.design/docs)
+# o10n.design
 
-This is the repository for my personal portfolio website, built with Next.js, TypeScript, and Tailwind CSS. The purpose of this project is to showcase my work as an analytics- and data-driven product designer with a strong emphasis on accessibility, research-based design, and developer-friendly practices.
+[Oğuzhan Özcan’s portfolio](https://o10n.design/) presents product design case studies, shipped products, concepts, and articles alongside interactive demos and a [Storybook component library](https://o10n.design/docs).
 
-## About Me
+## Local development
 
-**Oğuzhan Özcan**  
-I'm a product designer currently working at Jotform, focused on creating user-centered, accessible, and research-based designs that bridge the gap between user needs and developer capabilities. My experience spans across product design, UI/UX design, and graphic design, with a particular emphasis on enterprise products.
+Use Node.js 20.9+ and npm. From a fresh checkout, run `npm ci` followed by `npm run dev`. Open [localhost:3000](http://localhost:3000).
 
-## Technology Stack
+| Command | Purpose |
+| --- | --- |
+| `npm run check` | Run ESLint and TypeScript checks |
+| `npm run storybook` | Preview stories at [localhost:6006](http://localhost:6006) |
+| `npm run build-storybook` | Generate the static library for the site's `/docs` redirect |
+| `npm run build` | Build Storybook, Next.js, and the sitemap in sequence |
+| `npm start` | Serve the production build locally |
 
+For story tests, install Chromium with `npm exec -- playwright install chromium` and run `npm exec -- vitest run --project storybook`. To use an existing Google Chrome installation instead, run `PLAYWRIGHT_CHANNEL=chrome npm exec -- vitest run --project storybook` on macOS or Linux.
 
-- **Next.js**: React framework for building a modern, SEO-friendly, and performant website
-- **TypeScript**: Adds type safety to JavaScript, improving the development experience
-- **Tailwind CSS**: Utility-first CSS framework for building custom designs quickly
-- **Swiper.js**: For building interactive carousels and image galleries
-- **Material UI Icons**: For consistent and scalable iconography
-- **Vercel Analytics**: For tracking user interactions and improving the website
-- **Storybook**: For building a component library and documentation
-- **Chromatic**: For visual regression testing and collaboration
-- **Hotjar**: For tracking user interactions and improving the website
-- **Google Analytics**: For tracking user interactions and improving the website
-- **Google Tag Manager**: For tracking user interactions and improving the website
-- **Google Optimize**: For tracking user interactions and improving the website
+## Project layout
 
+- `src/app` contains Next.js 16 App Router pages and layouts built with React 19 and TypeScript.
+- `src/components` contains shared UI, charts, and interactive examples. Tailwind CSS 3, global CSS, and component styles define the presentation.
+- `src/stories` and `.storybook` contain Storybook 10 stories and configuration.
+- `public` contains static assets. The generated `public/docs` directory is ignored by Git.
 
-## Features
+## Publishing
 
-- Server-side rendering for better SEO
-- Image optimization with Next.js Image component
-- Responsive design for all devices
-- Accessible components and semantic HTML
-- Interactive case studies and project showcases
-- Smooth page transitions and animations
+Use `npm run build` as the deployment build command so the docs and sitemap are generated. The Next.js font loader needs access to Google Fonts during a cold build.
 
+Chromatic uploads are separate. Set `CHROMATIC_PROJECT_TOKEN` in the shell or CI secret store before running `npm run chromatic`. The normal site build does not require this token.
 
-## Contributing
-
-Feel free to submit issues and enhancement requests! I'm always open to feedback and suggestions for improving the portfolio.
-
+See [AGENTS.md](./AGENTS.md) for collaboration and content guidelines.
